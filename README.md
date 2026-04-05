@@ -115,6 +115,7 @@ The UI is appropriate for demonstration as an operator surface, but not yet as t
 See:
 - [Architecture Overview](./docs/ARCHITECTURE.md)
 - [Demo Walkthrough Script](./docs/DEMO_SCRIPT.md)
+- [Demo Assets Checklist](./docs/DEMO_ASSETS_CHECKLIST.md)
 - [Results and Evidence](./docs/RESULTS_AND_EVIDENCE.md)
 - [Publishing Checklist](./docs/PUBLISHING_CHECKLIST.md)
 
@@ -151,6 +152,9 @@ Suggested video structure:
 1. CLI run / orchestration proof
 2. finished output
 3. UI walkthrough of project/render/output flow
+
+Recommended asset names and screenshot list:
+- [Demo Assets Checklist](./docs/DEMO_ASSETS_CHECKLIST.md)
 
 ## Why This Repo Has No Code
 

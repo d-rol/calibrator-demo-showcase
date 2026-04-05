@@ -28,9 +28,11 @@ README.md
 docs/
   ARCHITECTURE.md
   DEMO_SCRIPT.md
+  DEMO_ASSETS_CHECKLIST.md
   RESULTS_AND_EVIDENCE.md
   PUBLISHING_CHECKLIST.md
 assets/
+  video/
   screenshots/
   gifs/
 ```
@@ -57,3 +59,4 @@ assets/
 3. no unverified business claims remain
 4. no source code is exposed
 5. demo video shows one clean end-to-end flow
+6. required screenshots from `docs/DEMO_ASSETS_CHECKLIST.md` are present
