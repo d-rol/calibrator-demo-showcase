@@ -161,9 +161,6 @@ This repository is designed for hiring review:
 - to avoid exposing private or non-public implementation details
 
 ## Contact
-
-Replace before publishing:
-- Name: `[your name]`
-- Email: `[your email]`
-- LinkedIn: `[your profile]`
-- Portfolio: `[your link]`
+- Name: `Dmitriy`
+- Email: `g231ff@gmail.com`
+- LinkedIn: `will be added later`
