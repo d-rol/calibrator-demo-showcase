@@ -67,16 +67,6 @@ flowchart LR
     G --> H["Outputs + Run History"]
 ```
 
-## Recommended Demo Structure
-
-For interviews, the strongest demo sequence is:
-
-1. show the **CLI / engine proof**
-2. show the **output artifact**
-3. then show the **UI workflow** around the same system
-
-This avoids overclaiming UI maturity while still showing product thinking.
-
 ## How It Works
 
 At a high level, Calibrator orchestrates several subsystems:
@@ -114,10 +104,7 @@ The UI is appropriate for demonstration as an operator surface, but not yet as t
 
 See:
 - [Architecture Overview](./docs/ARCHITECTURE.md)
-- [Demo Walkthrough Script](./docs/DEMO_SCRIPT.md)
-- [Demo Assets Checklist](./docs/DEMO_ASSETS_CHECKLIST.md)
 - [Results and Evidence](./docs/RESULTS_AND_EVIDENCE.md)
-- [Publishing Checklist](./docs/PUBLISHING_CHECKLIST.md)
 
 ## Tech Stack
 
@@ -144,17 +131,26 @@ Use the evidence pack here:
 
 ## Demo Video
 
-Replace this section before publishing:
-- `Demo video`: `[add Loom/YouTube/Vimeo link]`
-- `Screenshots`: `[add 3-5 screenshots or GIFs]`
+[![Watch the video](https://img.youtube.com/vi/JtCN6lp-z7M/hqdefault.jpg)](https://www.youtube.com/embed/JtCN6lp-z7M)
 
-Suggested video structure:
+https://www.youtube.com/watch?v=JtCN6lp-z7M
+
+Video structure:
 1. CLI run / orchestration proof
 2. finished output
 3. UI walkthrough of project/render/output flow
 
-Recommended asset names and screenshot list:
-- [Demo Assets Checklist](./docs/DEMO_ASSETS_CHECKLIST.md)
+**Projects overview:**
+![Image alt](assets/screenshots/projects-overview.png)
+
+**Single render preflight:**
+![Image alt](assets/screenshots/single-render-preflight.png)
+
+**Single render running:**
+![Image alt](assets/screenshots/single-render-running.png)
+
+**Outputs history:**
+![Image alt](assets/screenshots/outputs-history.png)
 
 ## Why This Repo Has No Code
 
