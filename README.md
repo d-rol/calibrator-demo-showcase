@@ -163,4 +163,5 @@ This repository is designed for hiring review:
 ## Contact
 - Name: `Dmitriy`
 - Email: `g231ff@gmail.com`
+- Telegram: `@drolchk`
 - LinkedIn: `will be added later`
