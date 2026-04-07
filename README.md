@@ -14,6 +14,29 @@ That is the honest current state of the system:
 - engine and orchestration are the strongest proof of execution
 - the UI already demonstrates product direction, but it is still evolving
 
+## Demo Video
+
+[![Watch the video](https://img.youtube.com/vi/JtCN6lp-z7M/hqdefault.jpg)](https://www.youtube.com/embed/JtCN6lp-z7M)
+
+https://www.youtube.com/watch?v=JtCN6lp-z7M
+
+Video structure:
+1. CLI run / orchestration proof
+2. finished output
+3. UI walkthrough of project/render/output flow
+
+**Projects overview:**
+![Image alt](assets/screenshots/projects-overview.png)
+
+**Single render preflight:**
+![Image alt](assets/screenshots/single-render-preflight.png)
+
+**Single render running:**
+![Image alt](assets/screenshots/single-render-running.png)
+
+**Outputs history:**
+![Image alt](assets/screenshots/outputs-history.png)
+
 ## What Problem It Solves
 
 Short-form video production often breaks down into too many manual steps:
@@ -128,29 +151,6 @@ Documented internal engineering evidence currently includes:
 
 Use the evidence pack here:
 - [Results and Evidence](./docs/RESULTS_AND_EVIDENCE.md)
-
-## Demo Video
-
-[![Watch the video](https://img.youtube.com/vi/JtCN6lp-z7M/hqdefault.jpg)](https://www.youtube.com/embed/JtCN6lp-z7M)
-
-https://www.youtube.com/watch?v=JtCN6lp-z7M
-
-Video structure:
-1. CLI run / orchestration proof
-2. finished output
-3. UI walkthrough of project/render/output flow
-
-**Projects overview:**
-![Image alt](assets/screenshots/projects-overview.png)
-
-**Single render preflight:**
-![Image alt](assets/screenshots/single-render-preflight.png)
-
-**Single render running:**
-![Image alt](assets/screenshots/single-render-running.png)
-
-**Outputs history:**
-![Image alt](assets/screenshots/outputs-history.png)
 
 ## Why This Repo Has No Code
 
